@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monster Music</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 class="logo"><span class="monster">Monster</span> Music</h1>
+  <button class="btn primary" id="openSignupBtn">ثبت نام</button>
+</header>
+
+<!-- فرم ثبت نام -->
+<div class="modal" id="signupModal">
+  <div class="modal-panel">
+    <button class="modal-close" id="closeSignup">&times;</button>
+    <h2>ثبت نام</h2>
+    <form id="signupForm">
+      <input type="text" name="username" placeholder="نام کاربری" required>
+      <input type="email" name="email" placeholder="ایمیل" required>
+      <input type="password" name="password" placeholder="رمز عبور" required>
+      <button type="submit" class="btn primary">ثبت نام</button>
+    </form>
+  </div>
+</div>
+
+<!-- بخش جستجو / اکسپلورر -->
+<div class="explorer">
+  <input type="text" id="searchInput" placeholder="جستجوی آهنگ یا هنرمند...">
+</div>
+
+<!-- بخش آپلود موزیک -->
+<section class="upload-section">
+  <form id="uploadForm" class="upload-panel">
+    <input type="text" name="songName" placeholder="نام آهنگ" required>
+    <input type="text" name="artistName" placeholder="نام هنرمند" required>
+    <textarea name="description" placeholder="توضیح آهنگ"></textarea>
+    <div class="dropzone" id="dropzone">
+      کشیدن و رها کردن کاور موزیک یا کلیک برای انتخاب
+      <input type="file" name="cover" id="cover" accept="image/*" required>
+    </div>
+    <div class="cover-preview"><img id="coverPreviewImg" alt="کاور"></div>
+    <input type="file" name="musicFile" id="musicFile" accept="audio/*" required>
+    <button type="submit" class="btn primary">آپلود آهنگ</button>
+  </form>
+</section>
+
+<!-- کارت‌های موزیک -->
+<section class="songs-grid" id="searchResults">
+  <!-- کارت‌های جستجو و آپلود اینجا اضافه می‌شوند -->
+</section>
+
+<!-- بک‌گراند Canvas -->
+<canvas id="bgCanvas"></canvas>
+
+<script src="bgCanvas.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
